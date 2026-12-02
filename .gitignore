@@ -1,0 +1,7 @@
+.vscode
+.editorconfig
+bin
+obj
+Assembly-CSharp*
+Build
+.DS_Store
