@@ -1,0 +1,9 @@
+World Scout lets you choose which world traits you want before you start a colony, then finds a seed that actually generates them.
+
+World generation is not modified: the mod finds a valid seed instead of adding traits to a world. The seed comes from the game itself, so you can share it and recreate the exact same world in an unmodded game.
+
+[b]How to use[/b]
+On the colony destination screen you can see every trait the selected world can roll. Choose what you like, up to the world's trait limit. The badge and tooltip on the reroll button will show your picks. Press the button and the mod searches for a seed whose world has those traits. Some combinations can never occur.
+
+[b]Compatibility[/b]
+Works in the base game and in Spaced Out! (you can pick traits separately for each asteroid).
