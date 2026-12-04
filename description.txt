@@ -7,3 +7,6 @@ On the new game screen you can see every trait the selected asteroid can have. C
 
 [b]Compatibility[/b]
 Works in both the base game and Spaced Out! (you can pick traits separately for each asteroid).
+
+[b]Source[/b]
+Source code and issue tracker: [url=https://github.com/hauh/oni-world-scout]github.com/hauh/oni-world-scout[/url]

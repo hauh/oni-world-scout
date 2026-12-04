@@ -4,10 +4,13 @@ set -e
 APP_ID=457140
 PUBLISHED_FILE_ID=3850667617
 
-if [[ -z "$1" ]]; then
-	echo "usage: ./publish.sh <steam_username>"
+if [[ -z "$1" || -z "$2" ]]; then
+	echo "usage: ./publish.sh <steam_username> <changenote>"
 	exit 1
 fi
+
+CHANGENOTE="${2//\\/\\\\}"
+CHANGENOTE="${CHANGENOTE//\"/\\\"}"
 
 cd "$(dirname "$0")"
 ROOT="$PWD"
@@ -32,7 +35,7 @@ cat > "$VDF" <<EOF
 	"visibility"      "2"
 	"title"           "World Scout"
 	"description"     "$DESCRIPTION"
-	"changenote"      "Russian translation"
+	"changenote"      "$CHANGENOTE"
 }
 EOF
 
