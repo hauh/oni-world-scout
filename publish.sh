@@ -32,7 +32,7 @@ cat > "$VDF" <<EOF
 	"visibility"      "2"
 	"title"           "World Scout"
 	"description"     "$DESCRIPTION"
-	"changenote"      "Initial release"
+	"changenote"      "Russian translation"
 }
 EOF
 
